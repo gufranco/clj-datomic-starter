@@ -6,6 +6,13 @@ updates:
       interval: weekly
     commit-message:
       prefix: build
+    ignore:
+      - dependency-name: clojure
+        update-types:
+          - version-update:semver-major
+      - dependency-name: eclipse-temurin
+        update-types:
+          - version-update:semver-major
 
   - package-ecosystem: docker-compose
     directory: /
@@ -13,3 +20,10 @@ updates:
       interval: weekly
     commit-message:
       prefix: build
+    ignore:
+      - dependency-name: clojure
+        update-types:
+          - version-update:semver-major
+      - dependency-name: eclipse-temurin
+        update-types:
+          - version-update:semver-major
